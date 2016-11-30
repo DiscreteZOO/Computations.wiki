@@ -4,6 +4,6 @@ The core idea of Discrete Zoo is to provide and combine several tools into one p
 
 * The [Sage interface](https://github.com/DiscreteZOO/DiscreteZOO-sage) to a database of graphs and other combinatorial objects is actively developed by Janoš Vidali.
 
-* An [online portal](https://discretezoo.xyz) for interaction with the database and some other tools.  Visitors will be able to search the database for objects and filter search results with respect to their properties.
+* An [online portal](http://discretezoo.xyz) for interaction with the database and some other tools.  Visitors will be able to search the database for objects and filter search results with respect to their properties.
 
 * A computation automation tool will enable users to quickly test hypotheses and compute new properties of objects by exploiting the parallel nature of such computations.
