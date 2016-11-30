@@ -1,0 +1,9 @@
+The core idea of Discrete Zoo is to provide and combine several tools into one platform.  The following tools have the highest priority and will likely be added and developed in the order in which they are listed.  The description below is not final and will likely change and grow as we explore the possibilities.
+
+* A [central database](https://github.com/DiscreteZOO/DiscreteZOO-core) of objects and their properties.  The rest of the tools will mainly provide ways to interact with the database.  At the moment, the only objects contained in the database are certain kinds of graphs, which serve as a basic testing ground for the software we are developing.  The goal is for the database to support various kinds of objects and to make inclusion of new types of objects easy.
+
+* The [Sage interface](https://github.com/DiscreteZOO/DiscreteZOO-sage) to a database of graphs and other combinatorial objects is actively developed by Janoš Vidali.
+
+* An online portal for interaction with the database and some other tools.  Visitors will be able to search the database for objects and filter search results with respect to their properties.
+
+* A computation automation tool will enable users to quickly test hypotheses and compute new properties of objects by exploiting the parallel nature of such computations.
