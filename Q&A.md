@@ -1,0 +1,2 @@
+# 1. When will you add more objects?
+As soon as the database software is more mature. We are aiming to provide a high quality tool which should enable adding new kinds of objects into the database easy. It is a large energy investment, but we expect it to more than pay off in the future.
