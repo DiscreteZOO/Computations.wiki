@@ -3,7 +3,7 @@ Having databases of several kinds of objects in one place should result in sever
 
 # Fingerprints
 
-[Tenner](http://math.mit.edu/conferences/stanley70/Site/Slides/Tenner.pdf) uses the term fingerprint to describe a small, canonical and language independent identifier of an object.  It might be worthwhile
+[Tenner](http://math.mit.edu/conferences/stanley70/Site/Slides/Tenner.pdf) uses the term fingerprint to describe a small, canonical and language independent identifier of an object.
 
 ## Fingerprints for graphs?
 
