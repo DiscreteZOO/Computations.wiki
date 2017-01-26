@@ -1,6 +1,8 @@
 * [Marston Conder's home page](https://www.math.auckland.ac.nz/~conder/)
 Lists of regular/chiral maps and hypermaps, goup actions on surfaces, symmetric graphs and regular/chiral polytopes.
 
+* [Foster census (cubic symmetric graphs)](http://staffhome.ecm.uwa.edu.au/~00013890/remote/foster/)
+
 * [GraphSym](http://www.graphsym.net)
 Censuses by Primož Potočnik, Pablo Spiga, and Gabriel Verret. Censuses of symmetric graphs, a census of rotary maps and a census of (2, *)-groups.
 
