@@ -19,3 +19,5 @@ Censuses by Primož Potočnik, Pablo Spiga, and Gabriel Verret. Censuses of symm
 * [SuiteSparse matrix collection](https://www.cise.ufl.edu/research/sparse/matrices/)
 
 * [House of graphs](https://hog.grinvin.org)
+
+* [Frank Ruskey's website](http://webhome.cs.uvic.ca/~ruskey/) Catalog of Cayley graphs and a combinatorial objects server
