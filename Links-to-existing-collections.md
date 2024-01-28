@@ -1,6 +1,6 @@
 # Other lists
 
-Alexander Konovalov's [list of mathematical databases](http://github.com/alex-konovalov/gnu/wiki/Mathematical-databases).
+Olexandr Konovalov's [list of mathematical databases](http://github.com/olexandr-konovalov/gnu/wiki/Mathematical-databases).
 
 # List of collections
 
